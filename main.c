@@ -160,7 +160,9 @@ static void run_menu(void)
 
         print_menu();
         if (scanf("%d", &command) != 1) {
-            break;
+           printf("  Неверный ввод\n");
+            while (getchar()!='\n');
+            continue;
         }
 
         switch (command) {
